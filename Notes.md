@@ -99,7 +99,16 @@ From the PID we translate it from hex to decimal using [uint32] ""
 
 ![image](https://github.com/protege987/ETW/assets/16273220/e495be20-5b68-4e1e-87a0-bcb16396dcbd)
 
+From the PID we can see explorer[.]exe process is using this provider and we can use the PID
+to look for the process through tasklist or get-process to learn more about it.
+
 ![image](https://github.com/protege987/ETW/assets/16273220/0ce8504b-adc0-4c8b-bd3c-bb512063277b)
+
+We can see from this provider an event log giving information about the network.
+This information is about the state of the network changing. 
+
+![image](https://github.com/protege987/ETW/assets/16273220/04056ed2-5b35-481f-a367-3cb6bb81eaea)
+
 
 Here we can the keywords, the event logs created, processes using this provider. 
 Below we can see an event log matching one of the keywords. 
@@ -107,6 +116,9 @@ Below we can see an event log matching one of the keywords.
 `Event viewer > Windows logs > Applications and Service logs > Microsoft`
 
 ![image](https://github.com/protege987/ETW/assets/16273220/647260e7-0e15-4129-8c03-601e5b903311)
+
+This is barely scratching the surface but we can see that ETW is able to provide quite a bit of information about what is 
+happening on the endpoint which can help us understand more about attacks, how to detect and prevent them.
 
 ### Resources :
 * https://www.ired.team/miscellaneous-reversing-forensics/windows-kernel-internals/etw-event-tracing-for-windows-101
